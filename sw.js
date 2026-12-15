@@ -6,7 +6,7 @@
      · x 解析片 / images 配图      → 用的时候才缓存（stale-while-revalidate）
      · 导航请求                    → network-first，离线回落缓存
    版本号必须随构建同步，否则旧缓存不会失效。 */
-const BUILD = 'v11';
+const BUILD = 'v12';
 const CORE_CACHE  = 'sz9d-core-'  + BUILD;
 const DATA_CACHE  = 'sz9d-data-'  + BUILD;
 const IMG_CACHE   = 'sz9d-img-'   + BUILD;
@@ -17,7 +17,7 @@ const CORE_ASSETS = [
   './index.html',
   './data/meta.js',
   './data/dict.js',
-  './images/pep_cover_9a.webp?v=v11'
+  './images/pep_cover_9a.webp?v=v12'
 ];
 /* 核心分片不在安装期预取：否则和首屏抢带宽（5 片 290KB）。
    改为运行时首次请求时缓存，用户第二次打开就是秒开。 */
