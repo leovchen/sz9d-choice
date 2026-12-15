@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="v10">
+<meta name="build" content="v10c">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f4f1e8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%232f5a44%22/%3E%3Cpath%20d%3D%22M32%2018v28%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22/%3E%3Cpath%20d%3D%22M14%2017c6-2.6%2012-2.6%2018%200v29c-6-2.6-12-2.6-18%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.96%22/%3E%3Cpath%20d%3D%22M50%2017c-6-2.6-12-2.6-18%200v29c6-2.6%2012-2.6%2018%200V17z%22%20fill%3D%22%23fff%22%20opacity%3D%22.82%22/%3E%3Cpath%20d%3D%22M19%2024h8M19%2030h8M37%2024h8M37%2030h8%22%20stroke%3D%22%232f5a44%22%20stroke-width%3D%222.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.65%22/%3E%3C/svg%3E">
@@ -15,7 +15,7 @@
    HTML / 入口脚本留同源，避免 jsDelivr 旧缓存命中不含本逻辑的旧版。 */
 window.__CDN_BASE="https://fastly.jsdelivr.net/gh/leovchen/sz9d-choice@main/";
 window.__IMG_BASE="https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/";
-window.__VDATA='v10';
+window.__VDATA='v10c';
 window.cdnUrl=function(rel){
   if(location.protocol==="https:"&&window.__CDN_BASE&&/^data\//.test(rel))
     return window.__CDN_BASE+rel+(rel.indexOf("?")<0?"?v="+window.__VDATA:"");
@@ -706,7 +706,7 @@ footer b{color:var(--ink2)}
       </div>
     </div>
     <div class="cw">
-      <img src="https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a.webp" srcset="https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a.webp 248w, https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a_2x.webp 496w" sizes="(max-width:620px) 42px, 240px" width="248" height="350" alt="统编版《道德与法治》九年级上册封面" onerror="this.onerror=null;this.srcset='';this.src='images/pep_cover_9a.webp'" style="width:100%;height:auto;aspect-ratio:248/350;object-fit:cover;border-radius:8px;display:block">
+      <img src="https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a.webp?v=v10c" srcset="https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a.webp?v=v10c 248w, https://gcore.jsdelivr.net/gh/leovchen/sz9d-choice@main/images/pep_cover_9a_2x.webp?v=v10c 496w" sizes="(max-width:620px) 42px, 240px" width="248" height="350" alt="统编版《道德与法治》九年级上册封面" onerror="this.onerror=null;this.srcset='';this.src='images/pep_cover_9a.webp'" style="width:100%;height:auto;aspect-ratio:248/350;object-fit:cover;border-radius:8px;display:block">
       <div class="cap"><b>统编版《道德与法治》九年级上册</b><span>人民教育出版社 · 期末复习</span></div>
     </div>
   </div>
